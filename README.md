@@ -1,45 +1,32 @@
-# Form Registrasi – Assessment I (Lab) Pemrograman Mobile
+# 📝 Form Registrasi Pengguna (Tugas 08)
 
-## Anggota Tim
-- Ghifari Alif Auladi (NIM: 2310130006)
+Aplikasi Flutter sederhana berupa form registrasi lengkap dengan validasi input, termasuk nama, email, password, dan konfirmasi password. Dirancang dengan antarmuka yang bersih dan responsif menggunakan Material 3.
 
-## Tema Aplikasi
-**Form Registrasi Pengguna** – Aplikasi sederhana untuk mengumpulkan data pengguna melalui form input lengkap dengan validasi real-time.
+---
 
-> 💡 *Catatan: Meskipun tema utama Assessment I berfokus pada "List-based app" (To-Do, Shopping List, dll), aplikasi ini dikembangkan sebagai bentuk eksplorasi validasi form yang tetap menggunakan struktur data dasar dan memenuhi kompetensi penggunaan widget serta logika Dart. Namun, jika diperlukan, form ini dapat dengan mudah diintegrasikan ke dalam salah satu tema utama (misal: menyimpan data pengguna ke dalam `List<User>`).*
+## 🚀 Fitur Utama
 
-## Deskripsi Fitur
-Aplikasi ini menyediakan:
 - ✅ Input **Nama Lengkap** (minimal 2 kata)
-- ✅ Input **Email** dengan validasi format
+- ✅ Validasi format **Email**
 - ✅ Input **Password** (minimal 6 karakter)
-- ✅ **Konfirmasi Password** dengan validasi kesesuaian
-- ✅ **Toggle “Lihat Password”** untuk kenyamanan pengguna
-- ✅ Validasi otomatis saat pengguna berinteraksi (`AutovalidateMode.onUserInteraction`)
-- ✅ Feedback visual melalui **SnackBar**:
-  - 🟢 Hijau: Registrasi berhasil
-  - 🔴 Merah: Input tidak valid
+- ✅ Konfirmasi **Password** harus sesuai
+- 👁️‍🗨️ Tombol toggle untuk **menampilkan/menyembunyikan password**
+- 📱 UI responsif dengan desain Material 3
+- 🛡️ Validasi real-time saat pengguna berinteraksi dengan form
+- 🎯 Notifikasi sukses/gagal menggunakan **SnackBar**
 
-## Pembagian Tugas
-- **Ghifari Alif Auladi (2310130006)**:  
-  Merancang UI/UX, mengimplementasikan logika validasi, mengelola state form, membuat dokumentasi, dan melakukan testing.
+---
 
-## Screenshot
-![Form Input](screenshots/form_input.png)  
-*Tampilan form registrasi lengkap dengan semua field*
+## 📦 Persyaratan
 
-![Validasi Error](screenshots/validasi_error.png)  
-*Contoh pesan error saat input tidak valid*
+- Flutter SDK versi terbaru
+- IDE (misalnya: VS Code atau Android Studio) dengan plugin Flutter/Dart
 
-> 📁 File screenshot disimpan dalam folder `screenshots/` pada repositori ini.
+---
 
-## Penjelasan Penggunaan List
-Meskipun aplikasi ini berfokus pada **form input**, struktur logika validasi dan manipulasi data yang digunakan **sangat relevan dengan penggunaan `List`** dalam konteks Assessment I. Sebagai contoh, jika dikembangkan lebih lanjut:
-- Data pengguna dapat disimpan dalam `List<Map<String, String>>` atau `List<User>`
-- Setiap entri registrasi dapat ditambahkan ke list menggunakan `list.add(data)`
-- Data dapat ditampilkan dalam `ListView.builder()` di halaman lain
-- Penghapusan data dapat dilakukan via `list.removeAt(index)`
+## ▶️ Cara Menjalankan
 
-Dalam implementasi saat ini, **semua data tetap disimpan sementara di memori** (melalui `TextEditingController`) dan **tidak disimpan ke database**, sesuai ketentuan soal.
-
-Aplikasi ini dibuat sebagai bagian dari **Assessment I (Lab)** mata kuliah **KBPR303 – Pemrograman Mobile**, Program Studi Ilmu Komputer, Universitas Ary Ginanjar.
+1. Clone atau unduh repositori ini.
+2. Buka terminal, lalu masuk ke direktori proyek:
+   ```bash
+   cd nama-folder-proyek
